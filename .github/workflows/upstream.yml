@@ -32,7 +32,7 @@ jobs:
       - name: Show what chanx resolved to
         run: |
           uv run --no-default-groups --extra ${{ matrix.backend }} \
-            python -c "import chanx; print('chanx', chanx.__version__)"
+            python -c "from importlib.metadata import version; print('chanx', version('chanx'))"
         continue-on-error: true
 
       - name: Run kit tests

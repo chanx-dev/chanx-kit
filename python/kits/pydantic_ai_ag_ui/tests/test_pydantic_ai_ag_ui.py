@@ -103,13 +103,23 @@ def types_of(messages: list[dict[str, Any]]) -> list[str]:
     return [m["payload"]["type"] for m in messages]
 
 
+async def receive_run(comm: Any, limit: int = 20) -> list[dict[str, Any]]:
+    """Read one run's events, up to and including ``RUN_FINISHED``."""
+    messages: list[dict[str, Any]] = []
+    for _ in range(limit):
+        messages += await receive_json(comm)
+        if messages[-1]["payload"]["type"] == "RUN_FINISHED":
+            return messages
+    raise AssertionError(f"No RUN_FINISHED after {limit}: {types_of(messages)}")
+
+
 async def test_a_run_is_bracketed_once(app: Any) -> None:
     """The adapter emits its own lifecycle, so the kit must not add a second one."""
     async with communicator(app, PATH, AgentConsumer) as comm:
         await comm.subscribe(THREAD)
         await comm.send_message(AgUiRunMessage(payload=run_input()), topic=THREAD)
 
-        messages = await receive_json(comm, 5)
+        messages = await receive_run(comm)
 
     types = types_of(messages)
 
@@ -125,12 +135,13 @@ async def test_an_approval_pauses_the_run_and_names_the_interrupt(app: Any) -> N
         await comm.subscribe(THREAD)
         await comm.send_message(AgUiRunMessage(payload=run_input()), topic=THREAD)
 
-        messages = await receive_json(comm, 5)
+        messages = await receive_run(comm)
 
     finished = messages[-1]
     outcome = finished["payload"]["outcome"]
 
-    assert types_of(messages) == [
+    # Pydantic AI 2.37+ opens an empty text message first, to parent the tool call.
+    assert [t for t in types_of(messages) if not t.startswith("TEXT_MESSAGE")] == [
         "RUN_STARTED",
         "TOOL_CALL_START",
         "TOOL_CALL_ARGS",
@@ -146,7 +157,7 @@ async def test_approving_resumes_the_run_from_server_held_history(app: Any) -> N
     async with communicator(app, PATH, AgentConsumer) as comm:
         await comm.subscribe(THREAD)
         await comm.send_message(AgUiRunMessage(payload=run_input()), topic=THREAD)
-        paused = await receive_json(comm, 5)
+        paused = await receive_run(comm)
         interrupt_id = paused[-1]["payload"]["outcome"]["interrupts"][0]["id"]
 
         await comm.send_message(
@@ -165,7 +176,7 @@ async def test_approving_resumes_the_run_from_server_held_history(app: Any) -> N
             ),
             topic=THREAD,
         )
-        resumed = await receive_json(comm, 7)
+        resumed = await receive_run(comm)
 
     assert types_of(resumed) == [
         "RUN_STARTED",
@@ -185,7 +196,7 @@ async def test_denying_the_tool_still_resumes_the_run(app: Any) -> None:
     async with communicator(app, PATH, AgentConsumer) as comm:
         await comm.subscribe(THREAD)
         await comm.send_message(AgUiRunMessage(payload=run_input()), topic=THREAD)
-        paused = await receive_json(comm, 5)
+        paused = await receive_run(comm)
         interrupt_id = paused[-1]["payload"]["outcome"]["interrupts"][0]["id"]
 
         await comm.send_message(
@@ -203,7 +214,7 @@ async def test_denying_the_tool_still_resumes_the_run(app: Any) -> None:
             ),
             topic=THREAD,
         )
-        resumed = await receive_json(comm, 8)
+        resumed = await receive_run(comm)
 
     assert types_of(resumed)[:2] == ["RUN_STARTED", "TOOL_CALL_RESULT"]
     assert types_of(resumed)[-1] == "RUN_FINISHED"
@@ -237,7 +248,7 @@ async def test_a_reconnect_is_told_the_conversation(app: Any) -> None:
     async with communicator(app, PATH, AgentConsumer) as comm:
         await comm.subscribe(THREAD)
         await comm.send_message(AgUiRunMessage(payload=run_input()), topic=THREAD)
-        await receive_json(comm, 5)
+        await receive_run(comm)
 
     async with communicator(app, PATH, AgentConsumer) as fresh:
         await fresh.subscribe(THREAD)
@@ -270,7 +281,7 @@ async def test_the_transcript_can_be_turned_off(app: Any) -> None:
     async with communicator(quiet_app, PATH, QuietConsumer) as comm:
         await comm.subscribe(THREAD)
         await comm.send_message(AgUiRunMessage(payload=run_input()), topic=THREAD)
-        await receive_json(comm, 5)
+        await receive_run(comm)
 
     async with communicator(quiet_app, PATH, QuietConsumer) as fresh:
         await fresh.subscribe(THREAD)

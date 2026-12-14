@@ -7,8 +7,8 @@ import (
 	"net/http"
 
 	"github.com/go-chi/chi/v5"
-	"go.chanx.dev/v2/asyncapi"
-	chanxhttp "go.chanx.dev/v2/nethttp"
+	"go.chanx.dev/v201/asyncapi"
+	chanxhttp "go.chanx.dev/v201/nethttp"
 
 	"app/internal/app"
 )

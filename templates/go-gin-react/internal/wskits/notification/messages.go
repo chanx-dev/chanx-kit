@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/google/jsonschema-go/jsonschema"
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 type NotificationLevel string

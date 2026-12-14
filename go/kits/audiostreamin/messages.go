@@ -2,7 +2,7 @@ package audiostreamin
 
 import (
 	"github.com/google/jsonschema-go/jsonschema"
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 // Encoding is raw PCM16 little-endian, interleaved when there are several channels.

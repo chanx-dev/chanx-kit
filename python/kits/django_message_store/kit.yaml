@@ -17,6 +17,6 @@ requires:
   - room-chat
 
 dependencies:
-  - "chanx>=2.10.0,<3"
+  - "chanx>=201,<202"
   - "django>=4.2"
   - "djangorestframework>=3.15"

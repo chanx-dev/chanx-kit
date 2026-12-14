@@ -5,9 +5,9 @@ go 1.25.0
 require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/google/jsonschema-go v0.4.3
-	go.chanx.dev/layers/redis/v2 v2.0.0
-	go.chanx.dev/layers/v2 v2.0.0
-	go.chanx.dev/v2 v2.1.0
+	go.chanx.dev/layers/redis/v201 v201.0.0
+	go.chanx.dev/layers/v201 v201.0.0
+	go.chanx.dev/v201 v201.0.0
 )
 
 require (

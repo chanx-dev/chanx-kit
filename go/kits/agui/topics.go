@@ -10,7 +10,7 @@ import (
 	"iter"
 	"sync"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 // Defaults for an AgUiTopic without its own stores.

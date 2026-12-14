@@ -5,7 +5,7 @@ import (
 	"encoding/hex"
 	"time"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 type ChatAuthor struct {

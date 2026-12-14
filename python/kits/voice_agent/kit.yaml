@@ -17,7 +17,7 @@ requires:
   - audio-stream-out
 
 dependencies:
-  - "chanx>=2.10.2,<3"
+  - "chanx>=201,<202"
   - "ag-ui-protocol>=1.0.0"
 
 optional:

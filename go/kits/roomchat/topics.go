@@ -4,7 +4,7 @@ package roomchat
 import (
 	"context"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 // DefaultStore is the history a RoomChatTopic without a Store uses.

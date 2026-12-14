@@ -90,7 +90,7 @@ requires:
   - presence
 
 dependencies:
-  - "chanx>=2.10.0,<3"
+  - "chanx>=201,<202"
 
 optional:
   tests:

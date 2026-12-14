@@ -348,14 +348,14 @@ wheels = [
 
 [[package]]
 name = "chanx"
-version = "2.14.0"
+version = "201.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fa/77/6aa89b391f80ff57769fa3867bed62f5152835d8285110ef99aebe56cc47/chanx-2.14.0.tar.gz", hash = "sha256:3182c59079c098b7ccc2094932be3bfc492ea12bde75aaf229cccede9a96e6d4", size = 95156, upload-time = "2026-11-03T12:39:12.75Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/a2/0f6c7039ccf385a3f38e6935c71a08f215bdcdb5c50127811c895761ae5b/chanx-201.0.0.tar.gz", hash = "sha256:4dfc43bed26e6d37c2d566fcab30ef6b430b3ac3f9066fef4f4dd6cf8468713f", size = 96171, upload-time = "2026-12-14T17:03:03.856Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2f/93/0f14cc502222881d3c7f6ba0cf8875cc0a8185bf2d0e71d19bd62e016697/chanx-2.14.0-py3-none-any.whl", hash = "sha256:d9f2f72dca10847efb90af3664e9f9df3e5417dd68bcb538d95a7e98b673c5d0", size = 123150, upload-time = "2026-11-03T12:39:10.539Z" },
+    { url = "https://files.pythonhosted.org/packages/06/49/d04a31bd2c3e0afdb75f26323f26c17fd66cb6701be3b666f0ede31117d3/chanx-201.0.0-py3-none-any.whl", hash = "sha256:6b0d0571f182585cb28bbb849c495b7e4ba99ecc6e8a553374a30ae6a3984ed6", size = 124235, upload-time = "2026-12-14T17:03:02.432Z" },
 ]
 
 [package.optional-dependencies]
@@ -390,7 +390,7 @@ dev = [
 requires-dist = [
     { name = "channels", extras = ["daphne"], specifier = ">=4.2" },
     { name = "channels-redis", specifier = ">=4.2" },
-    { name = "chanx", extras = ["channels"], specifier = ">=2.10.2,<3" },
+    { name = "chanx", extras = ["channels"], specifier = ">=201,<202" },
     { name = "django", specifier = ">=5.2" },
 ]
 

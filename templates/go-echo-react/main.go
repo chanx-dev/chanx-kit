@@ -6,7 +6,7 @@ import (
 	"net/http"
 
 	"github.com/labstack/echo/v5"
-	chanxecho "go.chanx.dev/adapters/echo/v2"
+	chanxecho "go.chanx.dev/adapters/echo/v201"
 
 	"app/internal/app"
 )

@@ -2,7 +2,7 @@ package agui
 
 import (
 	"github.com/google/jsonschema-go/jsonschema"
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 // RunAgentInput is AG-UI's run request; its schema is the contract's.

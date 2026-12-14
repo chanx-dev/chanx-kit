@@ -5,7 +5,7 @@ import (
 	"log"
 	"os"
 
-	"go.chanx.dev/v2/asyncapi"
+	"go.chanx.dev/v201/asyncapi"
 
 	"app/internal/app"
 )

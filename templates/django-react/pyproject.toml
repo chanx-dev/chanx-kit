@@ -7,7 +7,7 @@ dev = [
 dependencies = [
   "channels-redis>=4.2",
   "channels[daphne]>=4.2",
-  "chanx[channels]>=2.10.2,<3",
+  "chanx[channels]>=201,<202",
   "django>=5.2"
 ]
 description = "A Django + React app wired to chanx and chanx-js, ready for chanx-kit."

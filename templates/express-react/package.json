@@ -9,8 +9,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@chanx-js/layers": "^2.1.1",
-    "@chanx-js/server": "^2.2.0",
+    "@chanx-js/layers": "^201.0.0",
+    "@chanx-js/server": "^201.0.0",
     "express": "^5.3.0",
     "redis": "^6.0.0",
     "ws": "^8.22.0",

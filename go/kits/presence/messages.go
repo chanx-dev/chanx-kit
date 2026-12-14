@@ -1,6 +1,6 @@
 package presence
 
-import chanx "go.chanx.dev/v2"
+import chanx "go.chanx.dev/v201"
 
 // PresenceMember is someone present in a scope; ID identifies them across connections.
 type PresenceMember struct {

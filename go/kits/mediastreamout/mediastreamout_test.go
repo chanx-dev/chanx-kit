@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 type log struct {

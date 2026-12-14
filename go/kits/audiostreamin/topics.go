@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 
 	"go.chanx.dev/kit/kits/mediastreamin"
 )

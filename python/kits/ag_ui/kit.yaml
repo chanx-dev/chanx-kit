@@ -19,7 +19,7 @@ contract_topic: AgUiTopic
 dependencies:
   # 2.10.2 emits a discriminated union in the form AsyncAPI accepts;
   # earlier versions make the generated document invalid.
-  - "chanx>=2.10.2,<3"
+  - "chanx>=201,<202"
   - "ag-ui-protocol>=1.0.0"
 
 optional:

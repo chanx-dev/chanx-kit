@@ -11,7 +11,7 @@ import (
 	"os"
 	"strings"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 
 	"app/internal/app"
 )

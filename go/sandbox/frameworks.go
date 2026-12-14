@@ -8,12 +8,12 @@ import (
 	"github.com/gofiber/fiber/v3"
 	"github.com/gofiber/fiber/v3/middleware/adaptor"
 	"github.com/labstack/echo/v5"
-	chanxecho "go.chanx.dev/adapters/echo/v2"
-	chanxfiber "go.chanx.dev/adapters/fiber/v2"
-	chanxgin "go.chanx.dev/adapters/gin/v2"
-	chanx "go.chanx.dev/v2"
-	"go.chanx.dev/v2/asyncapi"
-	chanxhttp "go.chanx.dev/v2/nethttp"
+	chanxecho "go.chanx.dev/adapters/echo/v201"
+	chanxfiber "go.chanx.dev/adapters/fiber/v201"
+	chanxgin "go.chanx.dev/adapters/gin/v201"
+	chanx "go.chanx.dev/v201"
+	"go.chanx.dev/v201/asyncapi"
+	chanxhttp "go.chanx.dev/v201/nethttp"
 )
 
 // The same consumers on each framework; only the mounting differs.

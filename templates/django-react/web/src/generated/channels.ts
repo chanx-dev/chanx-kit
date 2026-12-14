@@ -21,7 +21,7 @@ export type NotificationBroadcastNotificationTopicToClient = NotificationAckedMe
 /** Notifications for the connected user, and for everyone. */
 export const notifications = defineChannel<NotificationsToServer, NotificationsToClient>()({
   name: "notifications",
-  address: "ws/notifications",
+  address: "/ws/notifications",
   heartbeat: true,
   topics: {
     /** Notifications addressed to one user: ``notification:user:<user_id>``. */

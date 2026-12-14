@@ -153,7 +153,7 @@ Porting a kit to Go or JS keeps that contract: the port reuses the Python names,
 requires:
   - presence            # another kit; resolved transitively at install time
 dependencies:
-  - "chanx>=2.10.0,<3"  # package deps, installed via the user's package manager
+  - "chanx>=201,<202"  # package deps, installed via the user's package manager
 
 optional:
   tests:

@@ -15,7 +15,7 @@ requires:
 implements: [transcriber@1, synthesizer@1]
 
 dependencies:
-  - "chanx>=2.10.2,<3"
+  - "chanx>=201,<202"
 
 # Installed together by default; `copit add @chanx-kit/fake-voice --only stt` keeps one.
 parts:

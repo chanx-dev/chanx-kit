@@ -38,8 +38,8 @@ TOOL_OUTPUTS = (
 WEB_SKIP = ("node_modules/", "dist/", "asyncapi.json", "src/generated/")
 
 JS_COMMON = {
-    "@chanx-js/layers": "^2.1.1",
-    "@chanx-js/server": "^2.2.0",
+    "@chanx-js/layers": "^201.0.0",
+    "@chanx-js/server": "^201.0.0",
     "redis": "^6.0.0",
     "zod": "^4.1.0",
 }
@@ -66,9 +66,9 @@ ALL = (
     Template("python", "django", "Django"),
     Template("go", "nethttp", "net/http"),
     Template("go", "chi", "chi", ("github.com/go-chi/chi/v5",)),
-    Template("go", "gin", "gin", ("go.chanx.dev/adapters/gin/v2",)),
-    Template("go", "echo", "Echo", ("go.chanx.dev/adapters/echo/v2",)),
-    Template("go", "fiber", "Fiber", ("go.chanx.dev/adapters/fiber/v2",)),
+    Template("go", "gin", "gin", ("go.chanx.dev/adapters/gin/v201",)),
+    Template("go", "echo", "Echo", ("go.chanx.dev/adapters/echo/v201",)),
+    Template("go", "fiber", "Fiber", ("go.chanx.dev/adapters/fiber/v201",)),
     Template(
         "js",
         "express",
@@ -280,7 +280,10 @@ def tooling(template: Template) -> None:
         case "go":
             if not (directory / "go.mod").exists():
                 (directory / "go.mod").write_text("module app\n\ngo 1.25.0\n")
-            modules = ("go.chanx.dev/v2@v2.1.0", "go.chanx.dev/layers/redis/v2@v2.0.0")
+            modules = (
+                "go.chanx.dev/v201@v201.0.0",
+                "go.chanx.dev/layers/redis/v201@v201.0.0",
+            )
             run(["go", "get", *modules, *template.requires], directory)
             run(["go", "mod", "tidy"], directory)
             spec = run(["go", "run", "./cmd/asyncapi"], directory)

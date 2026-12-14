@@ -5,10 +5,10 @@ go 1.25.0
 require (
 	github.com/google/jsonschema-go v0.4.3
 	github.com/labstack/echo/v5 v5.4.2
-	go.chanx.dev/adapters/echo/v2 v2.0.0
-	go.chanx.dev/layers/redis/v2 v2.0.0
-	go.chanx.dev/layers/v2 v2.0.0
-	go.chanx.dev/v2 v2.1.0
+	go.chanx.dev/adapters/echo/v201 v201.0.0
+	go.chanx.dev/layers/redis/v201 v201.0.0
+	go.chanx.dev/layers/v201 v201.0.0
+	go.chanx.dev/v201 v201.0.0
 )
 
 require (

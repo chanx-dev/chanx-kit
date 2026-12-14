@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	chanx "go.chanx.dev/v2"
-	"go.chanx.dev/v2/chanxtest"
+	chanx "go.chanx.dev/v201"
+	"go.chanx.dev/v201/chanxtest"
 )
 
 func reply(context.Context, RunAgentInput) iter.Seq2[Event, error] {

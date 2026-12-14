@@ -12,4 +12,4 @@ tags: [testing, pytest]
 authors: ["Huy Nguyen <ndhgl99@gmail.com>"]
 
 dependencies:
-  - "chanx>=2.10.0,<3"
+  - "chanx>=201,<202"

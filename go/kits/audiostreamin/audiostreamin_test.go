@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	chanx "go.chanx.dev/v2"
-	"go.chanx.dev/v2/chanxtest"
+	chanx "go.chanx.dev/v201"
+	"go.chanx.dev/v201/chanxtest"
 )
 
 // fakeStream records what it is sent and, on Finish, says one final per chunk received.

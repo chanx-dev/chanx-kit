@@ -4,7 +4,7 @@ package presence
 import (
 	"context"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 // DefaultStore is the roster a PresenceTopic without a Store uses.

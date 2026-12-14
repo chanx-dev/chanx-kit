@@ -6,7 +6,7 @@ import (
 	"log"
 	"net/http"
 
-	chanxhttp "go.chanx.dev/v2/nethttp"
+	chanxhttp "go.chanx.dev/v201/nethttp"
 
 	"app/internal/app"
 )

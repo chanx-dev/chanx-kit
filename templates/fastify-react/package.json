@@ -9,8 +9,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@chanx-js/layers": "^2.1.1",
-    "@chanx-js/server": "^2.2.0",
+    "@chanx-js/layers": "^201.0.0",
+    "@chanx-js/server": "^201.0.0",
     "@fastify/static": "^10.1.0",
     "@fastify/websocket": "^11.3.0",
     "fastify": "^5.12.0",

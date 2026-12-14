@@ -19,7 +19,7 @@ defines: transcriber@1
 contract_topic: TranscriberTopic
 
 dependencies:
-  - "chanx>=2.10.2,<3"
+  - "chanx>=201,<202"
 
 optional:
   tests:

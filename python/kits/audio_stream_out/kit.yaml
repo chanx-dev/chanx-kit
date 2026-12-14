@@ -20,7 +20,7 @@ defines: synthesizer@1
 contract_topic: SynthesizerTopic
 
 dependencies:
-  - "chanx>=2.10.2,<3"
+  - "chanx>=201,<202"
 
 optional:
   tests:

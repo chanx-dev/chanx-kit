@@ -55,7 +55,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "chanx>=2.10.2,<3",
+        "chanx>=201,<202",
         "ag-ui-protocol>=1.0.0"
       ],
       "variants": {},
@@ -99,7 +99,7 @@
         "media-stream-in"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -143,7 +143,7 @@
         "media-stream-out"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -183,7 +183,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "chanx>=2.10.0,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -216,7 +216,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "chanx>=2.10.0,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -259,7 +259,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3",
+        "chanx>=201,<202",
         "websockets>=13"
       ],
       "variants": {},
@@ -328,7 +328,7 @@
         "room-chat"
       ],
       "dependencies": [
-        "chanx>=2.10.0,<3",
+        "chanx>=201,<202",
         "django>=4.2",
         "djangorestframework>=3.15"
       ],
@@ -378,7 +378,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3",
+        "chanx>=201,<202",
         "websockets>=13"
       ],
       "variants": {},
@@ -448,7 +448,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -509,7 +509,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "chanx>=2.10.2,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -547,7 +547,7 @@
         "media-stream-in"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -581,7 +581,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "chanx>=2.10.0,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -625,7 +625,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3",
+        "chanx>=201,<202",
         "websockets>=13",
         "httpx>=0.27"
       ],
@@ -698,7 +698,7 @@
         "audio-stream-in"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3",
+        "chanx>=201,<202",
         "pipecat-ai>=1.3,<2"
       ],
       "variants": {},
@@ -737,7 +737,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "chanx>=2.10.0,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -782,7 +782,7 @@
         "conversation-store"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3",
+        "chanx>=201,<202",
         "pydantic-ai-slim[ag-ui]>=2.13"
       ],
       "variants": {},
@@ -823,7 +823,7 @@
         "presence"
       ],
       "dependencies": [
-        "chanx>=2.10.0,<3",
+        "chanx>=201,<202",
         "redis>=5"
       ],
       "variants": {},
@@ -860,7 +860,7 @@
         "presence"
       ],
       "dependencies": [
-        "chanx>=2.10.0,<3"
+        "chanx>=201,<202"
       ],
       "variants": {},
       "only_variants": [],
@@ -907,7 +907,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "chanx>=2.10.2,<3",
+        "chanx>=201,<202",
         "ag-ui-protocol>=1.0.0"
       ],
       "variants": {},

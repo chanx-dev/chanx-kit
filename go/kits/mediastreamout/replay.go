@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 type Entry struct {

@@ -39,7 +39,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -77,7 +77,7 @@
         "media-stream-in"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.3.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -113,7 +113,7 @@
         "media-stream-out"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -151,7 +151,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0",
+        "go.chanx.dev/v201@v201.0.0",
         "github.com/coder/websocket@v1.8.15"
       ],
       "variants": {},
@@ -216,7 +216,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0",
+        "go.chanx.dev/v201@v201.0.0",
         "github.com/coder/websocket@v1.8.15"
       ],
       "variants": {},
@@ -281,7 +281,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -335,7 +335,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -368,7 +368,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -400,7 +400,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "go.chanx.dev/v2@v2.1.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -437,7 +437,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0",
+        "go.chanx.dev/v201@v201.0.0",
         "github.com/coder/websocket@v1.8.15"
       ],
       "variants": {},
@@ -478,7 +478,7 @@
             "audio-stream-out"
           ],
           "dependencies": [
-            "go.chanx.dev/v2@v2.2.0"
+            "go.chanx.dev/v201@v201.0.0"
           ]
         }
       }
@@ -500,7 +500,7 @@
       ],
       "requires": [],
       "dependencies": [
-        "go.chanx.dev/v2@v2.1.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -535,7 +535,7 @@
         "presence"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.1.0",
+        "go.chanx.dev/v201@v201.0.0",
         "github.com/redis/go-redis/v9@v9.23.0"
       ],
       "variants": {},
@@ -575,7 +575,7 @@
         "presence"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.1.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],
@@ -613,7 +613,7 @@
         "audio-stream-out"
       ],
       "dependencies": [
-        "go.chanx.dev/v2@v2.2.0"
+        "go.chanx.dev/v201@v201.0.0"
       ],
       "variants": {},
       "only_variants": [],

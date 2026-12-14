@@ -15,4 +15,4 @@ requires:
   - media-stream-in  # its Base64Data carries the bytes
 
 dependencies:
-  - "chanx>=2.10.2,<3"
+  - "chanx>=201,<202"

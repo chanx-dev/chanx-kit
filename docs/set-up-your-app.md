@@ -200,7 +200,7 @@ are listed on), and the **AsyncAPI document** the browser's types are generated 
 === "Go"
 
     ```bash
-    go get go.chanx.dev/v2
+    go get go.chanx.dev/v201
     ```
 
     One engine holds the consumers, whatever your router. Kits go in `Topics`:
@@ -209,8 +209,8 @@ are listed on), and the **AsyncAPI document** the browser's types are generated 
     package app
 
     import (
-    	chanx "go.chanx.dev/v2"
-    	"go.chanx.dev/v2/asyncapi"
+    	chanx "go.chanx.dev/v201"
+    	"go.chanx.dev/v201/asyncapi"
     )
 
     var Info = asyncapi.Info{Title: "My app", Version: "1.0.0"}
@@ -235,7 +235,7 @@ are listed on), and the **AsyncAPI document** the browser's types are generated 
         ```go title="main.go"
         engine := app.New()
         mux := http.NewServeMux()
-        chanxhttp.Mount(mux, engine) // chanxhttp "go.chanx.dev/v2/nethttp"
+        chanxhttp.Mount(mux, engine) // chanxhttp "go.chanx.dev/v201/nethttp"
         chanxhttp.MountDocs(mux, engine, "/asyncapi", app.Info)
         log.Fatal(http.ListenAndServe(":8000", mux))
         ```
@@ -245,7 +245,7 @@ are listed on), and the **AsyncAPI document** the browser's types are generated 
         ```go title="main.go"
         engine := app.New()
         r := chi.NewRouter()
-        chanxhttp.Mount(r, engine, chanxhttp.NoMethod()) // chanxhttp "go.chanx.dev/v2/nethttp"
+        chanxhttp.Mount(r, engine, chanxhttp.NoMethod()) // chanxhttp "go.chanx.dev/v201/nethttp"
         r.Get("/asyncapi.json", asyncapi.JSONHandler(engine, app.Info).ServeHTTP)
         log.Fatal(http.ListenAndServe(":8000", r))
         ```
@@ -253,7 +253,7 @@ are listed on), and the **AsyncAPI document** the browser's types are generated 
     === "gin"
 
         ```bash
-        go get go.chanx.dev/adapters/gin/v2
+        go get go.chanx.dev/adapters/gin/v201
         ```
 
         ```go title="main.go"
@@ -267,7 +267,7 @@ are listed on), and the **AsyncAPI document** the browser's types are generated 
     === "Echo"
 
         ```bash
-        go get go.chanx.dev/adapters/echo/v2
+        go get go.chanx.dev/adapters/echo/v201
         ```
 
         ```go title="main.go"
@@ -281,7 +281,7 @@ are listed on), and the **AsyncAPI document** the browser's types are generated 
     === "Fiber"
 
         ```bash
-        go get go.chanx.dev/adapters/fiber/v2
+        go get go.chanx.dev/adapters/fiber/v201
         ```
 
         ```go title="main.go"

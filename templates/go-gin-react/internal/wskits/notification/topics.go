@@ -4,7 +4,7 @@ package notification
 import (
 	"context"
 
-	chanx "go.chanx.dev/v2"
+	chanx "go.chanx.dev/v201"
 )
 
 // Acks is the behaviour every notification topic shares.
